@@ -51,6 +51,8 @@ namespace matf_daa {
         std::string lcp;
 
         while(current->children.size() == 1) {
+            if(current->wordend)
+                break;
             auto child = current->children.begin();
             lcp += child->first;
             current = child->second;
