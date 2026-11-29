@@ -19,8 +19,6 @@ namespace matf_daa {
             }
         }
 
-        SegmentTree(std::vector<int> array) : SegmentTree(array, 0, [](int a, int b) { return a + b; }) {}
-
         void point_update(int pos, T value) {
             int n = m_tree.size() / 2;
 

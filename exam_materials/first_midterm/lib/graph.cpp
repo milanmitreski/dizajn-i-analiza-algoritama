@@ -224,6 +224,7 @@ namespace matf_daa {
         lowlink[v] = preorder[v];
 
         int child_no = 0;
+        bool is_cut_vertex = false;
 
         for(int u : m_neighbours[v]) {
             if(visited[u]) {
@@ -240,9 +241,13 @@ namespace matf_daa {
                 }
 
                 if(dfs_parent[v] != -1 && lowlink[u] >= preorder[v]) {
-                    cut_vertices.push_back(v);
+                    is_cut_vertex = true;
                 }
             }
+        }
+
+        if(is_cut_vertex) {
+            cut_vertices.push_back(v);
         }
 
         if(dfs_parent[v] == -1 && child_no > 1) {

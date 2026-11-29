@@ -1,8 +1,9 @@
 #pragma once
 
-#include <iostream>
 #include <vector>
 #include <functional>
+#include <algorithm>
+#include <iterator>
 
 namespace matf_daa {
     template <typename T>
@@ -50,17 +51,6 @@ namespace matf_daa {
             }
 
             return m_operation(result_left, result_right);
-        }
-
-        T point_query(size_t pos) const {
-            return range_query(pos, pos);
-        }
-
-        void print() const {
-            for(T elem : m_tree)  {
-                std::cout << elem << " ";
-            }
-            std::cout << std::endl;
         }
 
     private:

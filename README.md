@@ -16,7 +16,7 @@ U kolokvijumskim nedeljama biće organizovani praktični i teorijski kolokvijumi
 
 ### Prvi kolokvijum
 
-Prvi kolokvijum sastoji se od dva zadatka. Gradivo za prvi kolokvijum obuhvata prvih 7 nedelja vežbi, tj. direktorijume `week01`, `week02`, `week03`, `week04` i `week05`. U direktorijumu `exam_materials` mogu se naći materijali koji će biti dostupni studentima na prvom kolokvijumu. Od studenata će se očekivati da upotrebom dostupnih materijala reše zadate zadatke, na sličan način kako je to rađeno na časovima vežbi. \
+Prvi kolokvijum sastoji se od dva zadatka. Gradivo za prvi kolokvijum obuhvata prvih 7 nedelja vežbi, tj. direktorijume `week01`, `week02`, `week03`, `week04` i `week05`. U direktorijumu `exam_materials/first_midterm/lib` mogu se naći materijali koji će biti dostupni studentima na prvom kolokvijumu. Od studenata će se očekivati da upotrebom dostupnih materijala reše zadate zadatke, na sličan način kako je to rađeno na časovima vežbi. \
 \
 Termin prvog kolokvijuma u prvoj kolokvijumskoj nedelji je **petak, 27.11.2026 u 18:00**, pri čemu će se **prvo polagati teorijski deo u trajanju od 1 sat**, a nakon toga **praktični deo u trajanju od 1 sat**, uz pauzu od 15 minuta između dva dela.
 

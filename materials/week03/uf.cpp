@@ -43,7 +43,6 @@ namespace matf_daa {
     }
 
     void UnionFind::unite_rang(int x, int y) {
-        float wx, wy;
         int fx = find(x), fy = find(y);
 
         if(fx == fy)

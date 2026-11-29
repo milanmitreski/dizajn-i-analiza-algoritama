@@ -1,7 +1,7 @@
 #include "uf.hpp"
 
 namespace matf_daa {
-    UnionFind::UnionFind(int n) : m_n(n), m_rang(n, 0), m_size(n, 1), m_parent(n) {
+    UnionFind::UnionFind(int n) : m_n(n),  m_parent(n), m_rang(n, 0), m_size(n, 1) {
         for(int i = 0; i < m_n; i++) {
             m_parent[i] = i;
         }
