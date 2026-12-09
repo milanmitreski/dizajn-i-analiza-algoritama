@@ -26,8 +26,8 @@ namespace matf_daa {
 
         std::vector<int> scc(SCC type);
 
-        // problem03_biconnectedness
-        bool biconnected();
+        // problem03_semiconnectedness
+        bool semiconnected();
         Graph condensed(std::vector<int>& components);
 
 
@@ -52,6 +52,6 @@ namespace matf_daa {
         std::vector<std::vector<int>> transposed_neighbours();
         void scc_kosaraju_dfs(int v, std::vector<int>& components, int component_no, const std::vector<std::vector<int>>& transposed_neighbours);
         
-        bool biconnected_condensed();
+        bool semiconnected_condensed();
     };
 }

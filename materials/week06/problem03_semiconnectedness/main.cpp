@@ -13,7 +13,7 @@ int main() {
         g.add_edge(u, v);
     }
 
-    std::cout << (g.biconnected() ? "DA" : "NE") << std::endl;
+    std::cout << (g.semiconnected() ? "DA" : "NE") << std::endl;
 
     return 0;
 }

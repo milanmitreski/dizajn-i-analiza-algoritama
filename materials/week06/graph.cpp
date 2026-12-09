@@ -371,6 +371,7 @@ namespace matf_daa {
         }
     }
 
+    // problem03_biconnectedness
     Graph Graph::condensed(std::vector<int>& components) {
         int max_comp = components[0];
         for(int i = 1; i < this->m_n; i++) {
@@ -390,13 +391,13 @@ namespace matf_daa {
         return condensed;
     }
 
-    bool Graph::biconnected() {
+    bool Graph::semiconnected() {
         std::vector<int> components = this->scc(matf_daa::Graph::Tarjan);
         matf_daa::Graph condensed = this->condensed(components); 
-        return condensed.biconnected_condensed();
+        return condensed.semiconnected_condensed();
     }
 
-    bool Graph::biconnected_condensed() {
+    bool Graph::semiconnected_condensed() {
         std::vector<int> in_degrees(this->m_n, 0);
         std::vector<int> top_sort;
         int visited = 0;
